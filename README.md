@@ -2,6 +2,8 @@
 
 **Find an earthquake by reading its waves.** Every earthquake sends out a fast wave and a slow one. The wait between them tells you how far away it was, and three towns with three distances leave only one place it could have been. You learn to do that here, then find one on your own.
 
+**[Find the earthquake](https://suryasreenivasan.github.io/second-arrival/)**
+
 ![Two waves spreading from an earthquake, reaching five towns in turn, then five circles meeting at the quake](docs/waves.webp)
 
 For school students and anyone who has wondered how an earthquake is located within minutes. The only maths is one multiplication.
