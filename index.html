@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Second Arrival</title>
+<meta name="description" content="Find an earthquake by reading its waves. Learn why the gap between two shakes tells you how far away it was.">
+<meta name="theme-color" content="#dfe3ee">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Second Arrival">
+<meta property="og:description" content="Find an earthquake by reading its waves.">
+<meta property="og:url" content="https://suryasreenivasan.github.io/second-arrival/">
+<meta property="og:image" content="https://suryasreenivasan.github.io/second-arrival/docs/share.jpg">
+<meta property="og:image:alt" content="A map with three circles crossing at one place, above three seismograph lines.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23294a66'/%3E%3Cpath d='M2 17h7l2-4 2 7 2-4h4l2-11 3 22 3-11h3' stroke='%23fff' stroke-width='2.500' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+<div id="wait" role="status"><p id="wait-text">Unrolling the map</p><a id="wait-retry" href="" hidden>Try again</a></div>
+<noscript><p id="nojs">Second Arrival needs JavaScript to run.</p></noscript>
+<header><h1>Second Arrival</h1><ol id="path" aria-label="Steps"></ol><a href="https://suryasreenivasan.github.io/">More projects</a></header>
+<main>
+  <section id="talk"><h2 id="title" tabindex="-1"></h2><div id="guess"></div><div id="job"></div><div id="say" role="status"></div><div id="acts" class="row"></div></section>
+  <section id="bench" aria-label="Map and seismographs"><svg id="map" viewBox="0 0 300 190" tabindex="0" role="application" aria-label="Map. Arrow keys move the cross, Enter chooses that place."></svg><div id="clock"><button id="play">Set it off</button><label for="time">Seconds since the quake</label><input id="time" type="range" min="0" max="60" step="0.1" value="0"><output id="time-o">0</output></div><div id="papers"></div></section>
+</main>
+<footer id="foot"><p>The country is invented. The method is real. <a href="https://www.mtu.edu/geo/community/seismology/learn/earthquake-epicenter/">Michigan Tech on finding an epicentre</a>, <a href="https://www.usgs.gov/programs/earthquake-hazards/earthquake-travel-times">USGS travel times</a></p><button id="reset">Start over</button></footer>
+<script>
+window.trouble = function (t) { document.body.className = 'failed'; document.getElementById('wait-text').textContent = t; document.getElementById('wait-retry').hidden = false; };
+window.addEventListener('error', function (e) { if (document.body.className === 'failed') return; if (e.target && e.target.tagName === 'SCRIPT') trouble('Part of the page did not load. Check your connection, then try again.'); else if (document.body.classList.contains('loading')) trouble('Something went wrong while starting. Try again, or try another browser.'); }, true);
+</script>
+<script src="js/quake.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
