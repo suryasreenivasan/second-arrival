@@ -30,6 +30,7 @@ window.trouble = function (t) { document.body.className = 'failed'; document.get
 window.addEventListener('error', function (e) { if (document.body.className === 'failed') return; if (e.target && e.target.tagName === 'SCRIPT') trouble('Part of the page did not load. Check your connection, then try again.'); else if (document.body.classList.contains('loading')) trouble('Something went wrong while starting. Try again, or try another browser.'); }, true);
 </script>
 <script src="js/quake.js"></script>
+<script src="js/land.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
